@@ -77,9 +77,9 @@
       "sha256": "3e7e6f0ebe2e30c85c7f9c2ed358d5486cc756cff63036d10eb605b705d24284"
     },
     {
-      "bytes": 80822,
+      "bytes": 87152,
       "name": "CASH_TF2_9c2866e8_REPORTS.zip",
-      "sha256": "104b8989154b4df1d6bda8674fb7afffb0b9d0476df50fb363fcfb37a8380198"
+      "sha256": "f92b920b32425804c5fdc65fc3b354bd9a321f1e424c95a3df6439074d345dcb"
     },
     {
       "bytes": 22979108,
@@ -110,7 +110,7 @@
   "database_integrity": "ok",
   "package": "PREDIXA CASH TF2 completed historical run",
   "per_archive_max_bytes_exclusive": 48000000,
-  "reports_archive_self_hash_note": "REPORTS.zip is intentionally omitted from its embedded hash list; its SHA-256 is in the adjacent top-level SHA256SUMS.txt and top-level UPLOAD_MANIFEST.json.",
+  "reports_archive_self_hash_note": "REPORTS.zip is omitted from this embedded archive list to avoid self-referential checksums. The top-level UPLOAD_MANIFEST.json and SHA256SUMS.txt contain its checksum.",
   "run_id": "9c2866e8f6ca49bbb15c357c187f0db1",
   "run_status": "COMPLETED",
   "streams": {
@@ -357,5 +357,10 @@
       "stream_file": "CASH_TF2_SOURCE_SNAPSHOT.tar.gz",
       "stream_sha256": "d84ecc3cdfe749877238fa9097659b07176bd127f26bdd437b609a6eb1dafe6f"
     }
+  },
+  "summary_json": {
+    "bytes": 4080,
+    "path": "RESULT_SUMMARY.json",
+    "sha256": "080895d3515f7613f73c0e205a3efc291ab176ea84db76d62992e2e051e35384"
   }
 }

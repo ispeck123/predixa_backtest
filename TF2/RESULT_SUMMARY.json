@@ -1,0 +1,242 @@
+{
+ "db": "reports/offline_tf2/cash_tf2_3y_20261210/cash_tf2.sqlite",
+ "tables": {
+  "backtest_runs": 1,
+  "scan_tasks": 933418,
+  "sqlite_sequence": 6,
+  "task_coverage": 185,
+  "scan_results": 933418,
+  "regime_snapshots": 933418,
+  "zone_snapshots": 5042947,
+  "setup_results": 272633,
+  "simulated_trades": 97311,
+  "trade_path_metrics": 97311,
+  "worker_metrics": 20,
+  "errors": 0
+ },
+ "run": {
+  "git_commit": "d91b120f6f31a719dbb11bcdfcdac24dd79dc22a",
+  "status": "COMPLETED",
+  "task_count": 933418,
+  "completed_count": 933418,
+  "failed_count": 0,
+  "engine_version": "CURRENT_PRODUCTION",
+  "historical_start": "2023-12-04",
+  "historical_end": "2026-12-04"
+ },
+ "detected": {
+  "setups": "setup_results",
+  "trades": "simulated_trades",
+  "regime": "regime_snapshots"
+ },
+ "scoring": {
+  "setups": 272633,
+  "scored_nonnull": 272633,
+  "coverage": 1.0,
+  "by_status": {
+   "COMPUTED": 272633
+  }
+ },
+ "outcomes": {
+  "LOSS": 60578,
+  "UNRESOLVED": 16117,
+  "WIN": 20616
+ },
+ "performance": {
+  "ALL": {
+   "n": 81194,
+   "win_pct": 25.39,
+   "mean_R": 0.0807,
+   "PF": 1.108,
+   "sum_R": 6551.1
+  },
+  "BUY": {
+   "n": 81194,
+   "win_pct": 25.39,
+   "mean_R": 0.0807,
+   "PF": 1.108,
+   "sum_R": 6551.1
+  },
+  "SELL": {
+   "n": 0,
+   "win_pct": null,
+   "mean_R": null,
+   "PF": null,
+   "sum_R": 0
+  }
+ },
+ "score_decile": {
+  "n": 81194,
+  "pearson_score_vs_R": 0.0096,
+  "deciles": [
+   {
+    "decile": 1,
+    "n": 8119,
+    "score_lo": 39.6,
+    "score_hi": 58.4,
+    "win_pct": 27.0,
+    "mean_R": 0.0306
+   },
+   {
+    "decile": 2,
+    "n": 8119,
+    "score_lo": 58.4,
+    "score_hi": 62.1,
+    "win_pct": 27.8,
+    "mean_R": 0.1276
+   },
+   {
+    "decile": 3,
+    "n": 8120,
+    "score_lo": 62.1,
+    "score_hi": 64.9,
+    "win_pct": 26.7,
+    "mean_R": 0.0999
+   },
+   {
+    "decile": 4,
+    "n": 8119,
+    "score_lo": 64.9,
+    "score_hi": 67.2,
+    "win_pct": 26.3,
+    "mean_R": 0.1096
+   },
+   {
+    "decile": 5,
+    "n": 8120,
+    "score_lo": 67.2,
+    "score_hi": 69.6,
+    "win_pct": 25.3,
+    "mean_R": 0.0437
+   },
+   {
+    "decile": 6,
+    "n": 8119,
+    "score_lo": 69.6,
+    "score_hi": 71.8,
+    "win_pct": 25.8,
+    "mean_R": 0.0708
+   },
+   {
+    "decile": 7,
+    "n": 8119,
+    "score_lo": 71.8,
+    "score_hi": 73.9,
+    "win_pct": 22.2,
+    "mean_R": 0.0258
+   },
+   {
+    "decile": 8,
+    "n": 8120,
+    "score_lo": 73.9,
+    "score_hi": 76.9,
+    "win_pct": 22.5,
+    "mean_R": -0.0491
+   },
+   {
+    "decile": 9,
+    "n": 8119,
+    "score_lo": 76.9,
+    "score_hi": 79.8,
+    "win_pct": 24.6,
+    "mean_R": 0.0913
+   },
+   {
+    "decile": 10,
+    "n": 8120,
+    "score_lo": 79.8,
+    "score_hi": 90.1,
+    "win_pct": 25.5,
+    "mean_R": 0.2566
+   }
+  ]
+ },
+ "by_X_regime": {
+  "DN": {
+   "n": 31418,
+   "win_pct": 23.96,
+   "mean_R": 0.021,
+   "PF": 1.028,
+   "sum_R": 658.5
+  },
+  "SW": {
+   "n": 24006,
+   "win_pct": 26.82,
+   "mean_R": 0.1245,
+   "PF": 1.17,
+   "sum_R": 2988.0
+  },
+  "UP": {
+   "n": 25770,
+   "win_pct": 25.8,
+   "mean_R": 0.1127,
+   "PF": 1.152,
+   "sum_R": 2904.6
+  }
+ },
+ "by_side_X_regime": {
+  "BUY/DN": {
+   "n": 31418,
+   "win_pct": 23.96,
+   "mean_R": 0.021,
+   "PF": 1.028,
+   "sum_R": 658.5
+  },
+  "BUY/SW": {
+   "n": 24006,
+   "win_pct": 26.82,
+   "mean_R": 0.1245,
+   "PF": 1.17,
+   "sum_R": 2988.0
+  },
+  "BUY/UP": {
+   "n": 25770,
+   "win_pct": 25.8,
+   "mean_R": 0.1127,
+   "PF": 1.152,
+   "sum_R": 2904.6
+  }
+ },
+ "by_RR_band": {
+  "2.0-2.49": {
+   "n": 18653,
+   "win_pct": 31.39,
+   "mean_R": 0.0295,
+   "PF": 1.043,
+   "sum_R": 549.7
+  },
+  "2.5-2.99": {
+   "n": 18240,
+   "win_pct": 27.69,
+   "mean_R": 0.0328,
+   "PF": 1.045,
+   "sum_R": 598.6
+  },
+  "3.0-3.99": {
+   "n": 23086,
+   "win_pct": 23.81,
+   "mean_R": 0.0486,
+   "PF": 1.064,
+   "sum_R": 1121.6
+  },
+  "4.0+": {
+   "n": 21215,
+   "win_pct": 19.86,
+   "mean_R": 0.2018,
+   "PF": 1.252,
+   "sum_R": 4281.3
+  }
+ },
+ "mfe_gap": {
+  "wins": 20616,
+  "mean_realized_R": 3.256,
+  "mean_MFE_R": 3.832,
+  "mean_foregone_R": 0.576,
+  "median_foregone_R": 0.289,
+  "pct_2x_runners": 1.5
+ },
+ "failures": {
+  "error_rows": 0,
+  "by_type": {}
+ }
+}
