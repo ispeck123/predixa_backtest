@@ -1,0 +1,361 @@
+{
+  "archive_validation": "all standard ZIP archives CRC-tested; each below size limit",
+  "archives": [
+    {
+      "bytes": 6971755,
+      "name": "CASH_TF2_9c2866e8_COMPLETED_TRADES_EXPORT_PART_001.zip",
+      "sha256": "ba7bd390991e3787d96f4a1cf6657e2cfd9131f7875dcdf94e32dfdeb991582b"
+    },
+    {
+      "bytes": 30000186,
+      "name": "CASH_TF2_9c2866e8_DATABASE_PART_001.zip",
+      "sha256": "d0aaf047ab3fd48144ff99d29b2fc23a14bfaf72ac20cec7f930e3287c0659bd"
+    },
+    {
+      "bytes": 30000186,
+      "name": "CASH_TF2_9c2866e8_DATABASE_PART_002.zip",
+      "sha256": "46d126bfd3e75e66dee29e4b58ce306f7ca19a9360c4f491711339c632750657"
+    },
+    {
+      "bytes": 30000186,
+      "name": "CASH_TF2_9c2866e8_DATABASE_PART_003.zip",
+      "sha256": "3139b58553c407f5c79e4235c4d704e440ce77fcb898c3f8fe92e994b6d67bf7"
+    },
+    {
+      "bytes": 30000186,
+      "name": "CASH_TF2_9c2866e8_DATABASE_PART_004.zip",
+      "sha256": "1803f5a595b0304b1c1b4d7905b6646baa0f96c3f9a4d8521aa91f2d4b1f6219"
+    },
+    {
+      "bytes": 30000186,
+      "name": "CASH_TF2_9c2866e8_DATABASE_PART_005.zip",
+      "sha256": "ec4c8abfe4529177ec35409d08b396645cbdfac8ab10f9d86c3ea446479cda6e"
+    },
+    {
+      "bytes": 30000186,
+      "name": "CASH_TF2_9c2866e8_DATABASE_PART_006.zip",
+      "sha256": "2476018033b9bdee63ce92738c83086f2e980866852e857070c947966c182823"
+    },
+    {
+      "bytes": 30000186,
+      "name": "CASH_TF2_9c2866e8_DATABASE_PART_007.zip",
+      "sha256": "dcf78ebb097c9e4426344db087c7d9133246f164d53f179c981359cb7b595e90"
+    },
+    {
+      "bytes": 30000186,
+      "name": "CASH_TF2_9c2866e8_DATABASE_PART_008.zip",
+      "sha256": "dcc8982c3c78be07177c78e9fb4c7880d271c9ae0acadd50b3a71955b20e13f8"
+    },
+    {
+      "bytes": 30000186,
+      "name": "CASH_TF2_9c2866e8_DATABASE_PART_009.zip",
+      "sha256": "c573149bf95610d1f7872d13e7da21a83be0c5ba7f2ed9063d3470f2de4b2328"
+    },
+    {
+      "bytes": 8322802,
+      "name": "CASH_TF2_9c2866e8_DATABASE_PART_010.zip",
+      "sha256": "70163b3b2ec94ea6bc4882bd27a62f3da5f7f0a1394d51ea8d78fa32e54627b3"
+    },
+    {
+      "bytes": 30000178,
+      "name": "CASH_TF2_9c2866e8_EXECUTABLE_TASKS_EXPORT_PART_001.zip",
+      "sha256": "b085fa67bbbdddcf05475277095ff56005c45daaa8e1e5e3f0f1cf89f96cf59d"
+    },
+    {
+      "bytes": 297229,
+      "name": "CASH_TF2_9c2866e8_EXECUTABLE_TASKS_EXPORT_PART_002.zip",
+      "sha256": "0698d24f94263412c86d7e071508f9906e56a2b4ca8c1f6daf761bb1bc31378a"
+    },
+    {
+      "bytes": 280,
+      "name": "CASH_TF2_9c2866e8_FAILED_TASKS_EXPORT_PART_001.zip",
+      "sha256": "9219bb2cd280d98c74e4189215f81ac78611ce1b2866be3f52c341d12168e5cc"
+    },
+    {
+      "bytes": 6984,
+      "name": "CASH_TF2_9c2866e8_PERFORMANCE_BY_SYMBOL_EXPORT_PART_001.zip",
+      "sha256": "3e7e6f0ebe2e30c85c7f9c2ed358d5486cc756cff63036d10eb605b705d24284"
+    },
+    {
+      "bytes": 80822,
+      "name": "CASH_TF2_9c2866e8_REPORTS.zip",
+      "sha256": "104b8989154b4df1d6bda8674fb7afffb0b9d0476df50fb363fcfb37a8380198"
+    },
+    {
+      "bytes": 22979108,
+      "name": "CASH_TF2_9c2866e8_SCAN_RESULTS_EXPORT_PART_001.zip",
+      "sha256": "63ed48ed79d7b180cf9ed4d692bc744532f1659748ca2b4536d923b79f2fa6ef"
+    },
+    {
+      "bytes": 18736410,
+      "name": "CASH_TF2_9c2866e8_SETUPS_SCORES_AND_OUTCOMES_EXPORT_PART_001.zip",
+      "sha256": "67da0b17c15fb567b02063bd901f1c6226d86a8a4710c1767c7f6d2c118b3ee0"
+    },
+    {
+      "bytes": 30000196,
+      "name": "CASH_TF2_9c2866e8_SOURCES_PART_001.zip",
+      "sha256": "f82c9d23a660ec1c483d3f909f1d7ea16173a9589731215e8eb6227623dbc31d"
+    },
+    {
+      "bytes": 16908422,
+      "name": "CASH_TF2_9c2866e8_SOURCES_PART_002.zip",
+      "sha256": "4ab6ec884f2830863429b6c04cb568d7dc4bdf825489e709ccfb64b7efdb297f"
+    },
+    {
+      "bytes": 860877,
+      "name": "CASH_TF2_9c2866e8_UNRESOLVED_TRADES_EXPORT_PART_001.zip",
+      "sha256": "fb3a2a0092c6c471ad1cd038b988608d91876e19505420dd7053ed9d4fbef98b"
+    }
+  ],
+  "database_integrity": "ok",
+  "package": "PREDIXA CASH TF2 completed historical run",
+  "per_archive_max_bytes_exclusive": 48000000,
+  "reports_archive_self_hash_note": "REPORTS.zip is intentionally omitted from its embedded hash list; its SHA-256 is in the adjacent top-level SHA256SUMS.txt and top-level UPLOAD_MANIFEST.json.",
+  "run_id": "9c2866e8f6ca49bbb15c357c187f0db1",
+  "run_status": "COMPLETED",
+  "streams": {
+    "database": {
+      "parts": [
+        {
+          "member_name": "database/RESULT_DATABASE.sqlite.gz.chunk_001",
+          "part": 1,
+          "payload_bytes": 30000000,
+          "payload_sha256": "debe90e76c922e1baeb11b302c2afe49cf7f73566cb0cf654d6ea9da3d5852f1",
+          "zip_bytes": 30000186,
+          "zip_name": "CASH_TF2_9c2866e8_DATABASE_PART_001.zip",
+          "zip_sha256": "d0aaf047ab3fd48144ff99d29b2fc23a14bfaf72ac20cec7f930e3287c0659bd"
+        },
+        {
+          "member_name": "database/RESULT_DATABASE.sqlite.gz.chunk_002",
+          "part": 2,
+          "payload_bytes": 30000000,
+          "payload_sha256": "8606ea8a0cbc7812a6a6124be35fde1f24d7af2ef7a5d1ac75d7b94c926a0b80",
+          "zip_bytes": 30000186,
+          "zip_name": "CASH_TF2_9c2866e8_DATABASE_PART_002.zip",
+          "zip_sha256": "46d126bfd3e75e66dee29e4b58ce306f7ca19a9360c4f491711339c632750657"
+        },
+        {
+          "member_name": "database/RESULT_DATABASE.sqlite.gz.chunk_003",
+          "part": 3,
+          "payload_bytes": 30000000,
+          "payload_sha256": "1141964abebcf851c10c4511db2a7f34dbbceae48b58647504164933f725a59f",
+          "zip_bytes": 30000186,
+          "zip_name": "CASH_TF2_9c2866e8_DATABASE_PART_003.zip",
+          "zip_sha256": "3139b58553c407f5c79e4235c4d704e440ce77fcb898c3f8fe92e994b6d67bf7"
+        },
+        {
+          "member_name": "database/RESULT_DATABASE.sqlite.gz.chunk_004",
+          "part": 4,
+          "payload_bytes": 30000000,
+          "payload_sha256": "9fdcef77d57a74481ad3ba6bb6d9e653c6f579572878bfbae693e7dffaf7de4c",
+          "zip_bytes": 30000186,
+          "zip_name": "CASH_TF2_9c2866e8_DATABASE_PART_004.zip",
+          "zip_sha256": "1803f5a595b0304b1c1b4d7905b6646baa0f96c3f9a4d8521aa91f2d4b1f6219"
+        },
+        {
+          "member_name": "database/RESULT_DATABASE.sqlite.gz.chunk_005",
+          "part": 5,
+          "payload_bytes": 30000000,
+          "payload_sha256": "603ae9cd4467e8f76bfcaf676564c6331316300fb430804e044d8e9c8155b192",
+          "zip_bytes": 30000186,
+          "zip_name": "CASH_TF2_9c2866e8_DATABASE_PART_005.zip",
+          "zip_sha256": "ec4c8abfe4529177ec35409d08b396645cbdfac8ab10f9d86c3ea446479cda6e"
+        },
+        {
+          "member_name": "database/RESULT_DATABASE.sqlite.gz.chunk_006",
+          "part": 6,
+          "payload_bytes": 30000000,
+          "payload_sha256": "ca241aee75fbbe330afeb106298c5389ed893dbdb33ef24ff0a8660e6a9aad21",
+          "zip_bytes": 30000186,
+          "zip_name": "CASH_TF2_9c2866e8_DATABASE_PART_006.zip",
+          "zip_sha256": "2476018033b9bdee63ce92738c83086f2e980866852e857070c947966c182823"
+        },
+        {
+          "member_name": "database/RESULT_DATABASE.sqlite.gz.chunk_007",
+          "part": 7,
+          "payload_bytes": 30000000,
+          "payload_sha256": "7d978aeefe637567a06373dd435d3cac22175b8863eeca04654d8b04a35cbab9",
+          "zip_bytes": 30000186,
+          "zip_name": "CASH_TF2_9c2866e8_DATABASE_PART_007.zip",
+          "zip_sha256": "dcf78ebb097c9e4426344db087c7d9133246f164d53f179c981359cb7b595e90"
+        },
+        {
+          "member_name": "database/RESULT_DATABASE.sqlite.gz.chunk_008",
+          "part": 8,
+          "payload_bytes": 30000000,
+          "payload_sha256": "d647cc5af5761460c9a9d23ca07e5065dc2e8c9e1cbbb83c3a1ec0f59e0d7f31",
+          "zip_bytes": 30000186,
+          "zip_name": "CASH_TF2_9c2866e8_DATABASE_PART_008.zip",
+          "zip_sha256": "dcc8982c3c78be07177c78e9fb4c7880d271c9ae0acadd50b3a71955b20e13f8"
+        },
+        {
+          "member_name": "database/RESULT_DATABASE.sqlite.gz.chunk_009",
+          "part": 9,
+          "payload_bytes": 30000000,
+          "payload_sha256": "61fe539540aea6ea1f24ca1e2513cfcb86dfc637177606edb263f66a26787b66",
+          "zip_bytes": 30000186,
+          "zip_name": "CASH_TF2_9c2866e8_DATABASE_PART_009.zip",
+          "zip_sha256": "c573149bf95610d1f7872d13e7da21a83be0c5ba7f2ed9063d3470f2de4b2328"
+        },
+        {
+          "member_name": "database/RESULT_DATABASE.sqlite.gz.chunk_010",
+          "part": 10,
+          "payload_bytes": 8322616,
+          "payload_sha256": "52f12c383a76138fa4f9e7147763b6a76a00e8eb943b260ea55189b7f313546e",
+          "zip_bytes": 8322802,
+          "zip_name": "CASH_TF2_9c2866e8_DATABASE_PART_010.zip",
+          "zip_sha256": "70163b3b2ec94ea6bc4882bd27a62f3da5f7f0a1394d51ea8d78fa32e54627b3"
+        }
+      ],
+      "stream_bytes": 278322616,
+      "stream_file": "RESULT_DATABASE.sqlite.gz",
+      "stream_sha256": "02e839f1f106b45705a2b9b09831fd8edccfb7d80fcd91fff6947a11639c3366"
+    },
+    "exports/COMPLETED_TRADES.csv": {
+      "parts": [
+        {
+          "member_name": "export/COMPLETED_TRADES.csv.gz.chunk_001",
+          "part": 1,
+          "payload_bytes": 6971577,
+          "payload_sha256": "457a5ffb84ce474cd4d29b6ea49996def1aba9ba0f46302b7f56fae3a543a9d8",
+          "zip_bytes": 6971755,
+          "zip_name": "CASH_TF2_9c2866e8_COMPLETED_TRADES_EXPORT_PART_001.zip",
+          "zip_sha256": "ba7bd390991e3787d96f4a1cf6657e2cfd9131f7875dcdf94e32dfdeb991582b"
+        }
+      ],
+      "stream_bytes": 6971577,
+      "stream_file": "COMPLETED_TRADES.csv.gz",
+      "stream_sha256": "457a5ffb84ce474cd4d29b6ea49996def1aba9ba0f46302b7f56fae3a543a9d8"
+    },
+    "exports/EXECUTABLE_TASKS.csv": {
+      "parts": [
+        {
+          "member_name": "export/EXECUTABLE_TASKS.csv.gz.chunk_001",
+          "part": 1,
+          "payload_bytes": 30000000,
+          "payload_sha256": "38ce9c837d8d6691aef1eb3c5667db99d696e17c01a015a93ea2802ba2c3ce2e",
+          "zip_bytes": 30000178,
+          "zip_name": "CASH_TF2_9c2866e8_EXECUTABLE_TASKS_EXPORT_PART_001.zip",
+          "zip_sha256": "b085fa67bbbdddcf05475277095ff56005c45daaa8e1e5e3f0f1cf89f96cf59d"
+        },
+        {
+          "member_name": "export/EXECUTABLE_TASKS.csv.gz.chunk_002",
+          "part": 2,
+          "payload_bytes": 297051,
+          "payload_sha256": "cb039c8c62831da4a7b8bbdab2c879076386fb1639bdefd5f2f8527057d8d1c1",
+          "zip_bytes": 297229,
+          "zip_name": "CASH_TF2_9c2866e8_EXECUTABLE_TASKS_EXPORT_PART_002.zip",
+          "zip_sha256": "0698d24f94263412c86d7e071508f9906e56a2b4ca8c1f6daf761bb1bc31378a"
+        }
+      ],
+      "stream_bytes": 30297051,
+      "stream_file": "EXECUTABLE_TASKS.csv.gz",
+      "stream_sha256": "98b4bceb47e19d438b9e1f7a53ee283a731b7426de94575f0fb1381be1d298ce"
+    },
+    "exports/FAILED_TASKS.csv": {
+      "parts": [
+        {
+          "member_name": "export/FAILED_TASKS.csv.gz.chunk_001",
+          "part": 1,
+          "payload_bytes": 110,
+          "payload_sha256": "338cb62a0f3f0f7bc15e287d71ef7c99c940a4590516b108b70164ea87f7549d",
+          "zip_bytes": 280,
+          "zip_name": "CASH_TF2_9c2866e8_FAILED_TASKS_EXPORT_PART_001.zip",
+          "zip_sha256": "9219bb2cd280d98c74e4189215f81ac78611ce1b2866be3f52c341d12168e5cc"
+        }
+      ],
+      "stream_bytes": 110,
+      "stream_file": "FAILED_TASKS.csv.gz",
+      "stream_sha256": "338cb62a0f3f0f7bc15e287d71ef7c99c940a4590516b108b70164ea87f7549d"
+    },
+    "exports/PERFORMANCE_BY_SYMBOL.csv": {
+      "parts": [
+        {
+          "member_name": "export/PERFORMANCE_BY_SYMBOL.csv.gz.chunk_001",
+          "part": 1,
+          "payload_bytes": 6796,
+          "payload_sha256": "1e282f116d0cfdaee1e3dfb96da9fb09d70f9ddf9a4e27af1fe597e95e8df3d9",
+          "zip_bytes": 6984,
+          "zip_name": "CASH_TF2_9c2866e8_PERFORMANCE_BY_SYMBOL_EXPORT_PART_001.zip",
+          "zip_sha256": "3e7e6f0ebe2e30c85c7f9c2ed358d5486cc756cff63036d10eb605b705d24284"
+        }
+      ],
+      "stream_bytes": 6796,
+      "stream_file": "PERFORMANCE_BY_SYMBOL.csv.gz",
+      "stream_sha256": "1e282f116d0cfdaee1e3dfb96da9fb09d70f9ddf9a4e27af1fe597e95e8df3d9"
+    },
+    "exports/SCAN_RESULTS.csv": {
+      "parts": [
+        {
+          "member_name": "export/SCAN_RESULTS.csv.gz.chunk_001",
+          "part": 1,
+          "payload_bytes": 22978938,
+          "payload_sha256": "70ed35c75d88658c9f6f028337b97b7a8a173055e6d966820f482e27fbf86572",
+          "zip_bytes": 22979108,
+          "zip_name": "CASH_TF2_9c2866e8_SCAN_RESULTS_EXPORT_PART_001.zip",
+          "zip_sha256": "63ed48ed79d7b180cf9ed4d692bc744532f1659748ca2b4536d923b79f2fa6ef"
+        }
+      ],
+      "stream_bytes": 22978938,
+      "stream_file": "SCAN_RESULTS.csv.gz",
+      "stream_sha256": "70ed35c75d88658c9f6f028337b97b7a8a173055e6d966820f482e27fbf86572"
+    },
+    "exports/SETUPS_SCORES_AND_OUTCOMES.csv": {
+      "parts": [
+        {
+          "member_name": "export/SETUPS_SCORES_AND_OUTCOMES.csv.gz.chunk_001",
+          "part": 1,
+          "payload_bytes": 18736212,
+          "payload_sha256": "f8ea82e0a3ae8fced8eb49b17f9bc75994f50f955dd5585ea37b1126fce40792",
+          "zip_bytes": 18736410,
+          "zip_name": "CASH_TF2_9c2866e8_SETUPS_SCORES_AND_OUTCOMES_EXPORT_PART_001.zip",
+          "zip_sha256": "67da0b17c15fb567b02063bd901f1c6226d86a8a4710c1767c7f6d2c118b3ee0"
+        }
+      ],
+      "stream_bytes": 18736212,
+      "stream_file": "SETUPS_SCORES_AND_OUTCOMES.csv.gz",
+      "stream_sha256": "f8ea82e0a3ae8fced8eb49b17f9bc75994f50f955dd5585ea37b1126fce40792"
+    },
+    "exports/UNRESOLVED_TRADES.csv": {
+      "parts": [
+        {
+          "member_name": "export/UNRESOLVED_TRADES.csv.gz.chunk_001",
+          "part": 1,
+          "payload_bytes": 860697,
+          "payload_sha256": "0e51d6c06e7faf128e0f5454dfe1bb479bb126219434b2edee9a80ba0ac041c1",
+          "zip_bytes": 860877,
+          "zip_name": "CASH_TF2_9c2866e8_UNRESOLVED_TRADES_EXPORT_PART_001.zip",
+          "zip_sha256": "fb3a2a0092c6c471ad1cd038b988608d91876e19505420dd7053ed9d4fbef98b"
+        }
+      ],
+      "stream_bytes": 860697,
+      "stream_file": "UNRESOLVED_TRADES.csv.gz",
+      "stream_sha256": "0e51d6c06e7faf128e0f5454dfe1bb479bb126219434b2edee9a80ba0ac041c1"
+    },
+    "sources": {
+      "parts": [
+        {
+          "member_name": "sources/CASH_TF2_SOURCE_SNAPSHOT.tar.gz.chunk_001",
+          "part": 1,
+          "payload_bytes": 30000000,
+          "payload_sha256": "9f60f5d85a148440250962a5bb3b34e289d42444728a09e01bffba8c32c0f4c1",
+          "zip_bytes": 30000196,
+          "zip_name": "CASH_TF2_9c2866e8_SOURCES_PART_001.zip",
+          "zip_sha256": "f82c9d23a660ec1c483d3f909f1d7ea16173a9589731215e8eb6227623dbc31d"
+        },
+        {
+          "member_name": "sources/CASH_TF2_SOURCE_SNAPSHOT.tar.gz.chunk_002",
+          "part": 2,
+          "payload_bytes": 16908226,
+          "payload_sha256": "cb6bf8e0af24c0f0056ee371f91d84e3591782ad2b466e602483004dd9329380",
+          "zip_bytes": 16908422,
+          "zip_name": "CASH_TF2_9c2866e8_SOURCES_PART_002.zip",
+          "zip_sha256": "4ab6ec884f2830863429b6c04cb568d7dc4bdf825489e709ccfb64b7efdb297f"
+        }
+      ],
+      "stream_bytes": 46908226,
+      "stream_file": "CASH_TF2_SOURCE_SNAPSHOT.tar.gz",
+      "stream_sha256": "d84ecc3cdfe749877238fa9097659b07176bd127f26bdd437b609a6eb1dafe6f"
+    }
+  }
+}
